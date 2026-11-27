@@ -1,4 +1,25 @@
 papers:
+  - title: "Who Gains from Generative AI in Banking?"
+    authors: "Co-Authored with [Christian Hellum Bertelsen](https://www.au.dk/da/chbe@econ.au.dk), Christoffer Kok, [Anil Kumar](https://sites.google.com/view/anilkumar/home/), and Ixart Miquel-Flores"
+    date: "November 14, 2026"
+    links:
+      - label: "Available at SSRN"
+        url: "https://ssrn.com/abstract=7754060"
+    abstract: >-
+      We study how generative AI (GenAI) changed competition among euro area banks when frontier AI
+      capabilities expanded in early 2025. GenAI lowers the cost of processing unstructured information,
+      which is much of what banks learn about small firms. We combine ECB supervisory data on banks'
+      GenAI use at end-2024, before the shock, with loan-level data that allow us to compare banks
+      lending to the same firm. Banks already using GenAI in sales gained 3.1 percentage points in their
+      share of firms' credit relative to other lenders to the same firms, rising to 4.9 percentage
+      points among small and micro firms, without lowering loan rates. These gains came through
+      cross-selling to existing customers and winning a larger share of credit in new lending
+      relationships, and small and micro firms exposed to these banks obtained more credit overall.
+      These banks also paid lower rates on new term deposits without significant deposit outflows,
+      while the margins of banks further ahead in GenAI rose as their funding costs fell. In the first
+      year after the shock, the technology expanded credit to small firms and strengthened the market
+      position of the banks that were ahead.
+
   - title: "Financial Flexibility and Debt Maturity Concentration"
     authors: "Co-Authored with [Negar Ghanbari](https://www.bi.edu/about-bi/employees/department-of-finance/negar-ghanbari/) and [Anil Kumar](https://sites.google.com/view/anilkumar/home/)"
     date: "November 3, 2026"
