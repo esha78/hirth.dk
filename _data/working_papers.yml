@@ -1,4 +1,20 @@
 papers:
+  - title: "Credit Rating under Ambiguity"
+    authors: "Co-Authored with [Christian Hilpert](http://www.christianhilpert.de/), [Jan Pape](https://www.wiso.uni-hamburg.de/fachbereich-sozoek/professuren/szimayer/team/pape-jan.html), and [Alexander Szimayer](https://www.wiso.uni-hamburg.de/en/fachbereich-sozoek/professuren/szimayer/team/szimayer-alexander.html)"
+    date: "December 14, 2026"
+    links:
+      - label: "Available at SSRN"
+        url: "https://ssrn.com/abstract=4564357"
+    abstract: >-
+      We analyze a dynamic credit rating game with feedback effects in which the rating agency assesses a
+      firm under model uncertainty. The agency holds multiple priors over the firm's measurement error,
+      interpreted as heterogeneous analyst-team views of the firm's intangible assets, and its rating
+      feeds back into the firm's financing cost and default decision. Relative to a single-prior
+      benchmark, the ambiguity-averse agency places strictly more than half the weight on the less
+      informative of two endogenously selected priors. When priors share a common direction, jointly
+      pessimistic (optimistic) priors lead the firm to delay (accelerate) default, and credit spreads
+      inherit the pattern.
+
   - title: "Who Gains from Generative AI in Banking?"
     authors: "Co-Authored with [Christian Hellum Bertelsen](https://www.au.dk/da/chbe@econ.au.dk), [Christoffer Kok](https://www.ecb.europa.eu/pub/research/authors/profiles/christoffer-kok.en.html), [Anil Kumar](https://sites.google.com/view/anilkumar/home/), and [Ixart Miquel-Flores](https://ixartmiquel.com/)"
     date: "November 14, 2026"
@@ -42,22 +58,6 @@ papers:
       of higher real estate values on distance to default vanished during the crisis. Financial
       flexibility, by encouraging maturity clustering in good times, may thus become a hidden source
       of crisis-time fragility.
-
-  - title: "Credit Rating under Ambiguity"
-    authors: "Co-Authored with [Christian Hilpert](http://www.christianhilpert.de/), [Jan Pape](https://www.wiso.uni-hamburg.de/fachbereich-sozoek/professuren/szimayer/team/pape-jan.html), and [Alexander Szimayer](https://www.wiso.uni-hamburg.de/en/fachbereich-sozoek/professuren/szimayer/team/szimayer-alexander.html)"
-    date: "September 16, 2026"
-    links:
-      - label: "Available at SSRN"
-        url: "https://ssrn.com/abstract=4564357"
-    abstract: >-
-      We analyze a dynamic credit rating game with feedback effects in which the rating agency assesses a
-      firm under model uncertainty. The agency holds multiple priors over the firm's measurement error,
-      interpreted as heterogeneous analyst-team views of the firm's intangible assets, and its rating
-      feeds back into the firm's financing cost and default decision. Relative to a single-prior
-      benchmark, the ambiguity-averse agency places strictly more than half the weight on the less
-      informative of two endogenously selected priors. When priors share a common direction, jointly
-      pessimistic (optimistic) priors lead the firm to delay (accelerate) default, and credit spreads
-      inherit the pattern.
 
   - title: "Informative Financial Markets and Real Efficiency"
     authors: "Co-Authored with [Itay Goldstein](https://fnce.wharton.upenn.edu/profile/itayg/) and [Matthias Lassak](https://sites.google.com/view/matthiaslassak)"
